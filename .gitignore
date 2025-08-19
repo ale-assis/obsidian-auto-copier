@@ -1,0 +1,45 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.manifest
+*.spec
+
+# --- Virtual Envs ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Dependências locais ---
+*.db
+*.sqlite3
+
+# --- Logs e arquivos temporários ---
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# --- IDEs ---
+# PyCharm
+.idea
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# --- SO ---
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
